@@ -1,0 +1,77 @@
+
+body{
+    margin: 0%;
+}
+
+.carousel-indicators button{
+    border-radius: 50%;
+
+}
+
+.card{
+   margin: 30px 0px;
+
+}
+
+.nav-link{
+    margin:10px;
+    padding: 8px 20px !important;
+}
+header{
+    background-color: white;
+    border-bottom: 1px solid silver;
+    transition-duration: 0ms;
+
+}
+
+.nav-item:hover{
+    background-color: white;
+    font-size: 20px;
+}
+
+.navbar-brand{
+    transition-duration: 0ms;
+}
+
+
+.logo:hover{
+    font-size: 30px;
+
+}
+
+
+
+
+
+
+
+.row{
+    transition-duration: 0ms;
+    transition-property: widht;
+
+}
+
+.card:hover{
+     width: 250px; 
+}
+
+.bt{
+    color: blue;
+     margin-left: 125px;
+    border: 1px solid lightgray;
+}
+
+.new{
+    width:50px ;
+    background-color: green;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+
+}
+
+.last{
+    border-top: 1px solid silver;
+    padding: 20px;
+
+}
